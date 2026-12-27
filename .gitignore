@@ -1,0 +1,9 @@
+# Build output
+*.exe
+*.o
+/gpt
+/timed
+
+# Downloaded files
+model.safetensors
+input.txt
