@@ -51,7 +51,11 @@
  #endif
  
  /* === Macros (Model and Data Dimensions) === */
+ /* 1: compare one pass with stored sums and print timings. 0: generate text.
+    Choose from the command line with -DVALIDATE_PERFORMANCE=0. */
+ #ifndef VALIDATE_PERFORMANCE
  #define VALIDATE_PERFORMANCE 1
+ #endif
  
  #define ENC_FILE_SIZE 722883
  #define MAX_DATA_SIZE 1000000
